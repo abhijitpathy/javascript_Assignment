@@ -865,7 +865,4 @@ let key = "name";
 console.log(student[key]);
 console.log(student.getTotal());
 
-Output:
-Rahul
-255
 
