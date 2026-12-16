@@ -412,3 +412,4 @@ Price per item: Rs. ${pricePerItem}
 Total Amount: Rs. ${quantity * pricePerItem}`;
 
 console.log(receipt);
+
