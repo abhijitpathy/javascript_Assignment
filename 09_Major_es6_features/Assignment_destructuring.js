@@ -317,3 +317,128 @@ let { name: teacherName4 } = teacher4;
 console.log(studentName);
 console.log(teacherName4);
 // 
+// section 8
+// 1 default value destructuring means those variables which hav etheir own default value 
+// 2 output
+// kunal
+// salary
+
+// 3
+let user = {
+    username: "admin"
+};
+
+let { username, role = "User" } = user;
+
+console.log(username);
+console.log(role);
+
+// 4
+let student2 = {
+    name :"Abi",
+    branch:"cse"
+}
+let {name8,branch,semester = 2} = student2
+console.log(name8,branch,semester)
+
+// 5
+let order = {
+    product: "Headphones",
+    quantity: 2
+};
+
+let {product5,quantity5,deliveryStatus="online"} = order
+console.log(product5,quantity5,deliveryStatus)
+
+// 6
+// output =>
+// Aarav
+// null
+// India
+// the difference between missing property is that it gives undefined and property containing null is intentionally given null 
+
+// 7
+let event = {
+    eventName:"Abhi",
+    location:"atlanta"
+}
+let {name7,location,date="Not announced",organizer="College committee"} = event
+console.log(name7,location,date,organizer)
+
+// secition 9 
+// 1
+// nested object destructuring means to destructure a nested object, we use to reassign value into new variables
+
+// 2
+// surat
+// Gujrat
+
+// 3
+let company = {
+    name: "Tech Solutions",
+    location: {
+        city7: "Pune",
+        country: "India"
+    }
+};
+
+let { location:{ city7} } = company;
+
+console.log(city7);
+
+// 4
+let employee5 = {
+    name: "Ravi",
+    address: {
+        street: "MG Road",
+        city8: "Ahmedabad"
+    }
+};
+let {name112,address:{street,city8}} = employee5
+console.log(name112,street,city8)
+
+// 5
+let school = {
+    schoolName :"kv",
+    principal3:{
+        name9:"Rk.rathod",
+        experience:7
+    }
+}
+let {schoolName,principal3:{name9,experience}} = school
+console.log(schoolName,name9,experience)
+
+// 6
+let product9 = {
+    name: "Smart TV",
+    specifications: {
+        screen4: "55 inches",
+        resolution: "4K",
+        connectivity: {
+            wifi: true,
+            bluetooth: true
+        }
+    }
+};
+let {specifications:{screen4,resolution,connectivity:{wifi,bluetooth}}} = product9
+console.log(screen4,resolution,wifi,bluetooth)
+
+// 7
+const college = {
+  collegeName: "Swaminarayan University",
+  department: {
+    departmentName: "Computer Science and Engineering",
+    hod: "Dr. Patel"
+  },
+  contact: {
+    email: "info@college.edu",
+    phone: "+91-9876543210"
+  }
+};
+const {
+  collegeName,
+  department: { departmentName, hod },
+  contact: { email, phone }
+} = college;
+
+console.log(collegeName, departmentName, hod, email, phone);
