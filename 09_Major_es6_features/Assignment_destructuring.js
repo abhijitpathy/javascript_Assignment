@@ -444,7 +444,64 @@ const {
 console.log(collegeName, departmentName, hod, email, phone);
 
 // section 10
+// 1  
+// Destructuring in function parameters is an ES6 feature that lets you unpack properties from an object (or elements from an array) directly inside a function's parameter list, instead of receiving the whole object and accessing its properties one by one inside the function body.
 
+// Why it is useful when passing objects to functions
+// Cleaner, shorter code: You can use property names directly as variables instead of repeatedly writing obj.property.
 
+// 2
+// ishita lives in mumbai
 
+// 3
+function showProduct({ name, price }) {
+    console.log(name);
+    console.log(price);
+}
 
+showProduct({name:"Laptop",price :50000});
+
+// 4
+function showEmployee({name,department,salary}){
+    console.log(name)
+    console.log(department)
+    console.log(salary)
+}
+showEmployee({name:"Abi",department:"IT",salary:98000})
+
+// 5
+function displayBook(title,author,price){
+    console.log(title)
+    console.log(author)
+    console.log(price)
+}
+displayBook({title:"harry puttar",author:"JK ROWLET",price:1200})
+
+// 6
+function calculateBill({ price, quantity, discount }) {
+    let total = price * quantity;
+    let finalBill = total - discount;
+    console.log(`Final Bill Amount: ${finalBill}`);
+    return finalBill;
+}
+
+calculateBill({
+    price: 500,
+    quantity: 3,
+    discount: 200
+});
+
+// 7
+function displayStudent({ name, branch, address, address: { city, state } }) {
+  console.log(name);
+  console.log(branch);
+  console.log(address);
+  console.log(city);
+  console.log(state);
+}
+
+displayStudent({
+  name: "Abi",
+  branch: "CSE",
+  address: { city: "Oakland", state: "north carolina" }
+});
