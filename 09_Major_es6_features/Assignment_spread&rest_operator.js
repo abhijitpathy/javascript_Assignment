@@ -53,7 +53,7 @@ let intro = ["Abi", 21, "Aqualand"];
 console.log(introduce(...intro));
 
 
-// section 4 spread with objects
+//  Rest in function parameters
 // 1
 function sumAll(...nums) {
   let sum = 0;
@@ -84,3 +84,40 @@ console.log(calculateAverage(85));
 console.log(calculateAverage(80, 90, 100));
 
 
+//  Rest in Array destructuring
+
+// 1 
+let subject =["html","css","Javascript","React"]
+let [t,...subject3] = subject 
+console.log(t,subject3)
+
+// 2
+let colors = ["Red","Green","Blue","Yellow","Purple"]
+let [q,w,...color] =  colors
+console.log(colors)
+
+// 3
+let student4 = ["Arjun","Mahir","Krishna","Jenil","Aryan","Dev"]
+let [monitor,vicemonitor,...students] = student4
+console.log(monitor,vicemonitor,students)
+
+
+// Rest in object destructuring
+// 1
+let student5 = {
+  name:"Abhi",
+  age:19,
+  branch:"CSE"
+}
+let {name2,...details} = student5
+console.log(name2,details)
+
+// 2
+let product = {id:101,title:"laptop",price:67000,brand:"Lenevo",rating:4.0}
+let {title:d,price:p,...productx}= product
+console.log(d,p,productx)
+
+// 3
+let user4 = {name:"Krishna",age:19,city:"Ahemdabad",skills:["Html","css","js"],college:"codingGita"}
+let {name:name3,skills:JobSkills,...profile} = user4
+console.log(name3,JobSkills,profile)
